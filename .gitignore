@@ -1,0 +1,6 @@
+.env
+.env.txt
+runs/
+__pycache__/
+*.pyc
+lesson-03-submission.zip
